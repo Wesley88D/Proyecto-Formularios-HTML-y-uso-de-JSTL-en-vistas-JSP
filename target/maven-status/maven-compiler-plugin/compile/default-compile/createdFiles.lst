@@ -1,0 +1,3 @@
+com\edujspapp\model\Carrera.class
+com\edujspapp\service\CarreraService.class
+com\edujspapp\controller\CarreraControlador.class
